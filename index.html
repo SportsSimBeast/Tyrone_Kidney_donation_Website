@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Help Tyrone Chambers find a kidney donor. Learn how you can save a life today.">
+<meta name="keywords" content="kidney donor, organ donation, Tyrone Chambers, transplant help">
+<meta name="author" content="Support for Tyrone Chambers">
+
+<meta property="og:title" content="Kidney for Tyrone Chambers">
+<meta property="og:description" content="You could save his life. Become a donor today.">
+<meta property="og:image" content="images/patient.jpg">
+<meta property="og:type" content="website">
+<title>Kidney for Tyrone Chambers</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"></script>
+</head>
+
+<body>
+
+<div class="logo">
+    <img src="images/logo.png" alt="Kidney for Tyrone Logo">
+</div>
+
+<section class="section" id="donor-needed">
+    <h2>Kidney Donor Needed in the United States</h2>
+    <p>Tyrone Chambers is currently searching for a living kidney donor. If you are healthy and willing, you could help save his life.</p>
+</section>
+
+
+<header class="hero">
+    <div class="overlay">
+        <h1>Kidney for Tyrone</h1>
+        <p>You could save his life. Become a donor today.</p>
+        <button class="cta-btn" onclick="openForm()">Become a Donor</button>
+    </div>
+</header>
+
+<nav class="navbar">
+    <a href="#about">About</a>
+    <a href="#why">Why Donate</a>
+    <a href="#donate">Donate</a>
+    <a href="#updates">Updates</a>
+    <a href="#share">Share</a>
+</nav>
+
+<section id="about" class="section alt">
+    <h2>Meet Tyrone</h2>
+    <img src="images/patient.jpg" class="profile" alt="Tyrone Chambers">
+    <p>Tyrone Chambers is more than a patient—he's family, a friend, and someone deeply loved. After battling kidney disease, he is now in urgent need of a transplant.</p>
+    <p class="highlight">Without a donor, his time is limited. With one, his life can continue.</p>
+</section>
+
+<section id="why" class="section">
+    <h2>Why Donate?</h2>
+    <div class="grid">
+        <div>
+            <h3>✨ Live Normally</h3>
+            <p>Most donors live full, healthy lives with one kidney.</p>
+        </div>
+        <div>
+            <h3>⚡ Recovery Time</h3>
+            <p>Many donors return to normal life within weeks.</p>
+        </div>
+        <div>
+            <h3>💚 Costs Covered</h3>
+            <p>Medical expenses are typically covered.</p>
+        </div>
+    </div>
+</section>
+
+<section id="donate" class="section alt">
+    <h2>Become a Donor</h2>
+    <p>Your decision could save Tyrone's life.</p>
+    <button class="cta-btn" onclick="openForm()">Start Here</button>
+
+    <div id="donorForm" class="form-container">
+        <h3>Donor Interest Form</h3>
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <textarea id="message" placeholder="Any questions or message"></textarea>
+        <button class="cta-btn" onclick="submitForm()">Submit</button>
+    </div>
+</section>
+
+<section id="updates" class="section">
+    <h2>Updates</h2>
+    <p>No donor match yet. Please continue sharing Tyrone's story.</p>
+</section>
+
+<section id="share" class="section alt">
+    <h2>Help Spread the Word</h2>
+    <p>Sharing increases the chances of finding a donor.</p>
+    <div class="share-buttons">
+        <button onclick="shareFacebook()">📱 Facebook</button>
+        <button onclick="shareTwitter()">𝕏 Twitter</button>
+        <button onclick="copyLink()">🔗 Copy Link</button>
+    </div>
+    <p class="hashtag">#KidneyForTyrone</p>
+</section>
+
+<footer>
+    <p>💜 All donor evaluations are handled by licensed professionals. No payment is involved in organ donation.</p>
+</footer>
+
+<div class="sticky-cta">
+    <button onclick="openForm()">💜 Become a Donor</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

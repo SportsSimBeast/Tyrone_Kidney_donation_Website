@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Donor Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<h1>Donor Submissions</h1>
+<div id="donors"></div>
+
+<script>
+// Use the same firebaseConfig and db as in script.js
+// This assumes firebaseConfig and db are globally available
+
+db.collection("donors").orderBy("timestamp", "desc")
+.onSnapshot(snapshot => {
+    let output = "";
+    snapshot.forEach(doc => {
+        const d = doc.data();
+        output += `<p>${d.name} - ${d.email} - ${d.phone}</p>`;
+    });
+    document.getElementById("donors").innerHTML = output;
+});
+</script>
+
+</body>
+</html>
