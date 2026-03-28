@@ -280,3 +280,34 @@ footer {
 #bgVideo {
     display: none;
 }
+/* Mobile Phone View */
+@media (max-width: 768px) {
+    .logo {
+        position: static;
+        height: 70px;
+        margin-bottom: 15px;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        padding: 10px 0;
+        background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+        width: 100%;
+    }
+
+    .logo img {
+        height: 100%;
+        width: auto;
+    }
+
+    .hero {
+        height: 35vh;
+    }
+
+    .overlay h1 {
+        font-size: 2rem;
+    }
+
+    .overlay p {
+        font-size: 0.9rem;
+    }
+}
