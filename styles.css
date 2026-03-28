@@ -284,13 +284,13 @@ footer {
 @media (max-width: 768px) {
     .logo {
         position: static;
-        height: 70px;
-        margin-bottom: 15px;
+        height: 170px;
+        margin-bottom: 20px;
         justify-content: center;
         display: flex;
         align-items: center;
-        padding: 10px 0;
-        background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+        padding: 15px 0;
+        background: linear-gradient(135deg, #7c3aed 0%, #ccb913 35%);
         width: 100%;
     }
 
